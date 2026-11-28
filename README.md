@@ -1,4 +1,4 @@
-# instalily-prospects
+# instalily
 
 Which distributors need [InstaLILY](https://instalily.ai) next? A small, rerunnable prospect model built for my application to InstaLILY's Analyst, Office of the CEO role (Siddhant Tiwary, [siddhanttiwary.com](https://siddhanttiwary.com)).
 
